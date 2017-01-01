@@ -58,3 +58,15 @@ Sets the state of the backlight.
 Parameters:
 
 1. `State` - Backlight state (1 = ON, 0 = OFF, -1 = TOGGLE).
+
+
+#
+```C
+void pictorFrame();
+```
+Toggles the VSYNC pin to update the screen in VSYNC mode.
+
+**Note:** 
+* Exceeding 84Hz will not draw the bottom of the screen replacing it with a white stripe.
+* Refreshing the screen at below 30Hz will cause visible flickering in blocks of colour,
+* Refreshing at below 5Hz will cause the screen to begin to fade to white in between frames.
