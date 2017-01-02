@@ -11,3 +11,5 @@
 + [[Base LCD Commands|Base-Commands]]
 + [[LCD Array Commands|Array-Commands]]
 + [[LCD Composite Commands|Composite-Commands]]
+
+[[Sprite Creation|spriteCreator]]

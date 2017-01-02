@@ -37,3 +37,7 @@ Pictor is generally compatible with projects written for previous versions of Pi
 As such Pictor is not backwards compatible in the following ways:
 + Pictor 0.3.2 is totally incompatible with previous versions due to re-worked function names.
 
+***
+## Sprite Generation
+Although it is possible to create sprites by hand, for all but the simplest sprites this can be a time consuming. This can also become complicated for the types of sprite where the pixels are not stored as raw colour values.
+To solve this issue a sprite generation tool has been created to convert PNG images into sprite structures, this tool is [[spriteCreator|spriteCreator]].
